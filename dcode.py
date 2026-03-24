@@ -13,8 +13,12 @@ new_row = {
     'Name': 'Kasem', 'Age': 20, 'City': 'Citadell'
 }
 
+#another row 
+new_row1 = {'Name':'Rohan', 'Age': 16, 'City':'LAX'}
+
 # Step 3: add new row (FAST way)
 rows.append(new_row)
+rows.append(new_row1)
 
 # Step 4: create DataFrame once
 df = pd.DataFrame(rows)
